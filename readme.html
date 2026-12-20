@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1 - VR 全景漫游 | 由 DM720 驱动</title>
+    <meta name="description" content="1 - 本全景包含 10 个场景，由 DM720 本地编辑器生成。无需上传，隐私安全，极速渲染。">
+    <meta name="keywords" content="VR 全景，1, 720 全景，房产看房，DM720，虚拟漫游，2026-12-20">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="1 - VR 全景漫游">
+    <meta property="og:description" content="1">
+    <meta property="og:image" content="player/data/panos/dfada60d62f380782f1702379408482a/thumb.jpg">
+    <meta property="og:image:width" content="320">
+    <meta property="og:image:height" content="320">
+    <meta property="og:url" content="">
+
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f4f5f7;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 700px;
+            width: 100%;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+            padding: 40px;
+            box-sizing: border-box;
+            margin-top: 20px;
+        }
+
+        h1 {
+            color: #1a1a1a;
+            font-size: 26px;
+            border-bottom: 2px solid #8000ff;
+            padding-bottom: 15px;
+            margin-top: 0;
+            line-height: 1.4;
+        }
+
+        .cover-wrapper {
+            text-align: center;
+            margin: 30px 0;
+            padding: 10px;
+            background: #fafafa;
+            border-radius: 12px;
+            border: 1px solid #eee;
+        }
+
+        .cover-img {
+            width: 320px;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .cover-img:hover {
+            transform: scale(1.02);
+        }
+
+        .project-intro {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #444;
+            background: #f9f9ff;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #8000ff;
+        }
+
+        .meta-list {
+            list-style: none;
+            padding: 0;
+            margin: 25px 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .meta-list li {
+            background: #fff;
+            border: 1px solid #eee;
+            padding: 12px;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .meta-list strong {
+            color: #8000ff;
+            display: block;
+            margin-bottom: 4px;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .action-btn {
+            display: inline-block;
+            background-color: #8000ff;
+            color: white !important;
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-weight: 600;
+            text-decoration: none;
+            margin-top: 10px;
+            transition: background 0.2s;
+        }
+
+        .action-btn:hover {
+            background-color: #6a00d6;
+            text-decoration: none;
+        }
+
+        /* 【新增】免责声明样式 */
+        .disclaimer-box {
+            margin-top: 50px;
+            padding: 20px;
+            background-color: #fff8f8;
+            border: 1px solid #ffebeb;
+            border-radius: 8px;
+            font-size: 12px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .disclaimer-box h4 {
+            margin: 0 0 10px 0;
+            color: #d9534f;
+            font-size: 14px;
+        }
+
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-size: 24px;
+            font-weight: 800;
+            font-style: italic;
+            text-decoration: none;
+            color: #8000ff;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .footer-logo span {
+            color: #333;
+        }
+
+        .footer p {
+            font-size: 14px;
+            color: #777;
+            margin: 5px 0;
+        }
+
+        a {
+            color: #8000ff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                padding: 25px;
+            }
+
+            .cover-img {
+                width: 100%;
+                max-width: 320px;
+                height: auto;
+                aspect-ratio: 1/1;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>1</h1>
+
+        <p style="text-align: center; color: #666; font-size: 14px;">
+            本全景项目由 <a href="https://dm720.com" target="_blank"><strong>DM720</strong></a>
+            本地引擎强力驱动
+        </p>
+
+        <div class="cover-wrapper">
+            <img src="player/data/panos/dfada60d62f380782f1702379408482a/thumb.jpg" alt="1 全景封面图" class="cover-img">
+            <p style="font-size: 13px; color: #888; margin-top: 10px;">🖱️ 点击下方按钮开始沉浸式漫游</p>
+            <a href="./index.html" class="action-btn">🚀 开始全景漫游</a>
+        </div>
+
+        <div class="project-intro">
+            <strong>项目简介：</strong><br>
+            1
+        </div>
+
+        <ul class="meta-list">
+            <li><strong>场景数量</strong>10 个独立空间</li>
+            <li><strong>交互热点</strong>3 处细节标注</li>
+            <li><strong>生成日期</strong>2026-12-20</li>
+            <li><strong>渲染核心</strong>DM720 WebAssembly</li>
+        </ul>
+
+        <p>您已成功将此 VR 全景漫游项目部署至服务器。如需修改场景、热点或交互逻辑，请使用源文件在 <a href="https://dm720.com"
+                target="_blank">DM720 编辑器</a> 中重新编辑并导出。</p>
+
+        <div class="disclaimer-box">
+            <h4>⚠️ 免责声明</h4>
+            <p>
+                1. <strong>内容责任：</strong>本页面所展示的全景图像、文字描述、音频视频等内容均由用户（项目部署者）自行上传并提供。<strong>DM720
+                    仅提供技术工具与生成引擎，不对内容的真实性、合法性、准确性负责。</strong><br>
+                2. <strong>版权说明：</strong>本项目所有素材版权归原权利人所有。未经授权使用他人素材引发的法律纠纷，与 DM720 无关。<br>
+                3. <strong>隐私保护：</strong>DM720 倡导“本地优先”原则，本项目数据未强制上传至云端，隐私由部署者自行管理。<br>
+                4. 如发现本页面包含违规、侵权或不当内容，请直接联系页面部署者处理，或通过 <a href="mailto:support@dm720.com">support@dm720.com</a> 向我们举报。
+            </p>
+        </div>
+
+        <div class="footer">
+            <a href="https://dm720.com" target="_blank"
+                class="footer-logo">DM<span>720</span></a>
+            <p>
+                一款为专业摄影师和房产中介打造的极速全景工具。<br>
+                无需上传、保护隐私、一键交付。
+            </p>
+            <p style="margin-top: 15px;">
+                <a href="https://dm720.com" target="_blank" style="font-weight: bold;">👉
+                    免费制作您的第一个 VR 全景项目</a>
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>

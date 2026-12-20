@@ -1,0 +1,7 @@
+<krpano>
+ <lensflares name="obj" webvr_enabled="true">
+   <item name="flarka19599" ath="148.20" atv="-42.09" scene="scene_pano1" typ="blinkstyle3" />
+   <item name="flarka34431" ath="203.00" atv="-41.36" scene="scene_pano2" typ="blinkstyle1" />
+   <item name="flarka50876" ath="208.08" atv="-41.43" scene="scene_pano3" typ="blinkstyle7" />
+ </lensflares>
+</krpano>

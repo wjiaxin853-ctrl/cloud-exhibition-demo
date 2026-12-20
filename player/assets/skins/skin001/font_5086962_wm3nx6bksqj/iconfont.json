@@ -1,0 +1,128 @@
+{
+  "id": "5086962",
+  "name": "skin-0001",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "32506056",
+      "name": "自动旋转",
+      "font_class": "zidongxuanzhuan",
+      "unicode": "e63e",
+      "unicode_decimal": 58942
+    },
+    {
+      "icon_id": "11565259",
+      "name": "陀螺仪_line",
+      "font_class": "tuoluoyi_line",
+      "unicode": "e608",
+      "unicode_decimal": 58888
+    },
+    {
+      "icon_id": "949819",
+      "name": "VR-互动",
+      "font_class": "vr-m",
+      "unicode": "e617",
+      "unicode_decimal": 58903
+    },
+    {
+      "icon_id": "8263959",
+      "name": "解说",
+      "font_class": "jieshuo",
+      "unicode": "eabc",
+      "unicode_decimal": 60092
+    },
+    {
+      "icon_id": "26082656",
+      "name": "退出全屏",
+      "font_class": "tuichuquanping1",
+      "unicode": "e629",
+      "unicode_decimal": 58921
+    },
+    {
+      "icon_id": "26082665",
+      "name": "全屏",
+      "font_class": "quanping1",
+      "unicode": "e628",
+      "unicode_decimal": 58920
+    },
+    {
+      "icon_id": "37391648",
+      "name": "音乐开",
+      "font_class": "yinlekai",
+      "unicode": "e75a",
+      "unicode_decimal": 59226
+    },
+    {
+      "icon_id": "826134",
+      "name": "关闭",
+      "font_class": "guanbi",
+      "unicode": "e620",
+      "unicode_decimal": 58912
+    },
+    {
+      "icon_id": "77697",
+      "name": "点赞",
+      "font_class": "dianzan",
+      "unicode": "e600",
+      "unicode_decimal": 58880
+    },
+    {
+      "icon_id": "6380878",
+      "name": "点赞_块",
+      "font_class": "dianzan_kuai",
+      "unicode": "ec8c",
+      "unicode_decimal": 60556
+    },
+    {
+      "icon_id": "577384",
+      "name": "信息",
+      "font_class": "xinxi",
+      "unicode": "e763",
+      "unicode_decimal": 59235
+    },
+    {
+      "icon_id": "5896808",
+      "name": "地图-地标",
+      "font_class": "ditu-dibiao",
+      "unicode": "ec3f",
+      "unicode_decimal": 60479
+    },
+    {
+      "icon_id": "8765150",
+      "name": "全屏",
+      "font_class": "quanping",
+      "unicode": "e62c",
+      "unicode_decimal": 58924
+    },
+    {
+      "icon_id": "12975011",
+      "name": "信息",
+      "font_class": "xinxi1",
+      "unicode": "e636",
+      "unicode_decimal": 58934
+    },
+    {
+      "icon_id": "21334468",
+      "name": "分享 已分享",
+      "font_class": "fenxiangyifenxiang",
+      "unicode": "e60a",
+      "unicode_decimal": 58890
+    },
+    {
+      "icon_id": "35241451",
+      "name": "退出全屏",
+      "font_class": "tuichuquanping",
+      "unicode": "e66a",
+      "unicode_decimal": 58986
+    },
+    {
+      "icon_id": "11352817",
+      "name": "缩略图",
+      "font_class": "suolvetu",
+      "unicode": "e616",
+      "unicode_decimal": 58902
+    }
+  ]
+}
